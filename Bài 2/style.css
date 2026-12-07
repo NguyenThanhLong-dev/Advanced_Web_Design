@@ -1,0 +1,274 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	margin: 0;
+	background: #fff;
+	color: #111;
+	font-family: Arial, Helvetica, sans-serif;
+}
+
+.top-bar {
+	display: flex;
+	min-height: 74px;
+	align-items: center;
+	justify-content: space-between;
+	gap: 28px;
+	padding: 12px 1.2%;
+}
+
+.logo {
+	color: #050505;
+	font-size: 40px;
+	font-style: italic;
+	font-weight: 900;
+	letter-spacing: 1px;
+	line-height: 1;
+	text-decoration: none;
+}
+
+.main-nav {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	gap: 30px;
+}
+
+.main-nav a {
+	color: #555;
+	font-size: 13px;
+	font-weight: 500;
+	text-decoration: none;
+	transition: color 0.2s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+	color: #111;
+}
+
+.header-actions {
+	display: flex;
+	align-items: center;
+	gap: 16px;
+}
+
+.icon-link {
+	position: relative;
+	display: inline-flex;
+	width: 22px;
+	height: 28px;
+	align-items: center;
+	justify-content: center;
+	color: #111;
+}
+
+.icon-link svg,
+.search-form button svg {
+	width: 18px;
+	height: 18px;
+	fill: none;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 2;
+}
+
+.search-form {
+	display: flex;
+	width: 170px;
+	height: 34px;
+	align-items: center;
+	padding: 0 9px;
+	border: 1px solid #d8d8d8;
+	border-radius: 999px;
+}
+
+.search-form input {
+	width: 100%;
+	min-width: 0;
+	border: 0;
+	outline: 0;
+	background: transparent;
+	color: #222;
+	font: inherit;
+	font-size: 13px;
+}
+
+.search-form input::placeholder {
+	color: #aaa;
+}
+
+.search-form button {
+	display: grid;
+	padding: 0;
+	border: 0;
+	background: transparent;
+	color: #111;
+	cursor: pointer;
+	place-items: center;
+}
+
+.best-sellers {
+	width: min(974px, 80%);
+	margin: 16px auto 40px;
+}
+
+.best-sellers h1 {
+	width: 420px;
+	max-width: 100%;
+	margin: 0 0 44px;
+	padding-bottom: 8px;
+	color: #333;
+	font-size: 24px;
+	font-weight: 400;
+}
+
+.product-grid {
+	display: grid;
+	grid-template-columns: repeat(4, minmax(0, 1fr));
+	gap: 25px;
+}
+
+.product-card {
+	min-width: 0;
+	padding: 7px;
+	border: 1px solid #dedede;
+	border-radius: 3px;
+	box-shadow: 0 1px 3px rgb(0 0 0 / 5%);
+	text-align: center;
+}
+
+.product-card img {
+	display: block;
+	width: 100%;
+	height: clamp(250px, 25.3vw, 310px);
+	object-fit: cover;
+}
+
+.product-card h2 {
+	margin: 5px 0 8px;
+	color: #444;
+	font-size: 16px;
+	font-weight: 400;
+	line-height: 1.2;
+}
+
+.product-price {
+	margin: 0 0 8px;
+	color: #555;
+	font-size: 14px;
+}
+
+.add-to-cart {
+	display: inline-grid;
+	width: 43px;
+	height: 33px;
+	padding: 6px;
+	border: 1px solid #e4c535;
+	border-radius: 3px;
+	background: #fff;
+	color: #111;
+	cursor: pointer;
+	place-items: center;
+	transition: background-color 0.2s ease, border-color 0.2s ease;
+}
+
+.add-to-cart svg {
+	width: 18px;
+	height: 18px;
+	fill: none;
+	stroke: currentColor;
+	stroke-linecap: round;
+	stroke-linejoin: round;
+	stroke-width: 2;
+}
+
+.add-to-cart:hover {
+	border-color: #c9ab20;
+	background: #fff9dc;
+}
+
+.add-to-cart:focus-visible,
+.main-nav a:focus-visible,
+.icon-link:focus-visible,
+.search-form:focus-within {
+	outline: 2px solid #b69a16;
+	outline-offset: 3px;
+}
+
+.product-card[hidden] {
+	display: none;
+}
+
+@media (max-width: 900px) {
+	.top-bar {
+		flex-wrap: wrap;
+		gap: 16px;
+		padding: 14px 4%;
+	}
+
+	.main-nav {
+		order: 3;
+		width: 100%;
+		gap: 20px;
+	}
+
+	.best-sellers {
+		width: min(620px, 90%);
+	}
+
+	.product-grid {
+		grid-template-columns: repeat(2, minmax(0, 1fr));
+		gap: 20px;
+	}
+}
+
+@media (max-width: 520px) {
+	.top-bar {
+		gap: 12px;
+	}
+
+	.logo {
+		font-size: 34px;
+	}
+
+	.header-actions {
+		gap: 10px;
+	}
+
+	.search-form {
+		width: 130px;
+	}
+
+	.main-nav {
+		justify-content: space-between;
+		gap: 8px;
+	}
+
+	.main-nav a {
+		font-size: 11px;
+	}
+
+	.best-sellers {
+		margin-top: 24px;
+	}
+
+	.best-sellers h1 {
+		margin-bottom: 24px;
+		font-size: 21px;
+	}
+
+	.product-grid {
+		gap: 12px;
+	}
+
+	.product-card img {
+		height: 230px;
+	}
+
+	.product-card h2 {
+		font-size: 14px;
+	}
+}

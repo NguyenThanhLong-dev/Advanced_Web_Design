@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Women's Products</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<div class="wrapper">
+		<div class="top-bar">
+			<div class="title">WOMEN'S PRODUCTS</div>
+			<div class="menu" id="filterMenu">
+				<span class="active" data-cat="all">All</span>
+				<span data-cat="clothings">Clothings</span>
+				<span data-cat="bags">Bags</span>
+				<span data-cat="shoes">Shoes</span>
+				<span data-cat="watches">Watches</span>
+				<span data-cat="googles">Googles</span>
+			</div>
+		</div>
+
+		<div class="main-grid">
+			<div class="left-products">
+				<div class="card" data-cat="bags">
+					<img src="images/bag.jpg" alt="Women Bags">
+					<p class="name">Women Bags</p>
+					<p class="price">€100.00</p>
+					<p class="price price-strike">€50.00</p>
+					<button class="btn add-btn" data-name="Women Bags">ADD TO CART</button>
+				</div>
+
+				<div class="card" data-cat="googles">
+					<img src="images/glasses.jpg" alt="Google">
+					<p class="name">Google</p>
+					<p class="price">€25.00</p>
+					<p class="price">&nbsp;</p>
+					<button class="btn add-btn" data-name="Google">ADD TO CART</button>
+				</div>
+			</div>
+
+			<div class="right-banner">
+				<img src="images/banner.jpg" alt="For Women">
+				<div class="banner-content">
+					<h2>FOR WOMEN</h2>
+					<button class="btn" id="viewAllBtn">VIEW ALL</button>
+				</div>
+			</div>
+		</div>
+	</div>
+
+	<script src="script.js"></script>
+</body>
+</html>

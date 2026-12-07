@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>NTL | Thời trang</title>
+	<link rel="stylesheet" href="style.css">
+</head>
+<body>
+	<header class="top-bar">
+		<a class="logo" href="#home">NTL</a>
+
+		<nav class="main-nav" aria-label="Điều hướng chính">
+			<a href="#home">TRANG CHỦ</a>
+			<a href="#design">DESIGN</a>
+			<a href="#vay">VÁY</a>
+			<a href="#ao">ÁO</a>
+			<a href="#quan">QUẦN</a>
+			<a href="#about">ABOUT</a>
+		</nav>
+
+		<div class="header-actions">
+			<a class="icon-link" href="#account" aria-label="Tài khoản">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="3.5"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></svg>
+			</a>
+			<a class="icon-link cart-link" href="#cart" aria-label="Giỏ hàng">
+				<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg>
+			</a>
+			<form class="search-form" role="search" action="#">
+				<input type="search" placeholder="Search.." aria-label="Tìm kiếm">
+				<button type="submit" aria-label="Tìm kiếm">
+					<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 5 5"></path></svg>
+				</button>
+			</form>
+		</div>
+	</header>
+
+	<main id="home">
+		<section class="best-sellers" aria-labelledby="best-sellers-title">
+			<h1 id="best-sellers-title">Sản phẩm bán chạy</h1>
+			<div class="product-grid">
+				<article class="product-card">
+					<img src="images/áo dài họa tiết.jpg" alt="Áo dài thêu họa tiết">
+					<h2>Áo dài thêu họa tiết</h2>
+					<p class="product-price">122000đ</p>
+					<button class="add-to-cart" type="button" aria-label="Thêm Áo dài thêu họa tiết vào giỏ hàng">
+						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg>
+					</button>
+				</article>
+				<article class="product-card">
+					<img src="images/áo dài truyền thống.webp" alt="Áo dài truyền thống">
+					<h2>Áo dài truyền thống</h2>
+					<p class="product-price">400000đ</p>
+					<button class="add-to-cart" type="button" aria-label="Thêm Áo dài truyền thống vào giỏ hàng">
+						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg>
+					</button>
+				</article>
+				<article class="product-card">
+					<img src="images/áo dài.webp" alt="Áo dài">
+					<h2>Áo dài</h2>
+					<p class="product-price">350000đ</p>
+					<button class="add-to-cart" type="button" aria-label="Thêm Áo dài vào giỏ hàng">
+						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg>
+					</button>
+				</article>
+				<article class="product-card">
+					<img src="images/áo dài hiện đại.jpg" alt="Áo dài hiện đại">
+					<h2>Áo dài hiện đại</h2>
+					<p class="product-price">564000đ</p>
+					<button class="add-to-cart" type="button" aria-label="Thêm Áo dài hiện đại vào giỏ hàng">
+						<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h2l2.2 11.2a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 1.9-1.5L22 8H6"></path><circle cx="10" cy="21" r="1"></circle><circle cx="18" cy="21" r="1"></circle></svg>
+					</button>
+				</article>
+			</div>
+		</section>
+	</main>
+
+	<script src="script.js"></script>
+</body>
+</html>
