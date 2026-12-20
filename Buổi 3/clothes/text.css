@@ -1,0 +1,68 @@
+/* Font chữ và màu chữ chung cho cả trang */
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    color: #212529;
+}
+
+/* Khung nội dung rộng 700px, căn giữa trang */
+.section {
+    width: 700px;
+    margin: 30px auto;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 500;
+    font-size: 48px;
+}
+
+/* Dùng flex để chữ nhãn bên trái, ô nhập bên phải */
+form p label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Ô nhập chiếm 65% chiều rộng, có bo góc */
+form input {
+    width: 65%;
+    padding: 10px 12px;
+    border: 1px solid #ced4da;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+/* Nút Add: nền đen, chữ trắng, đổi con trỏ thành bàn tay khi rê chuột */
+button {
+    background: #212529;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    padding: 8px 16px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+/* Bảng rộng full, gộp viền các ô lại (border-collapse) */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 10px;
+}
+
+/* Ô tiêu đề cột: nền xám đậm, chữ trắng */
+th {
+    background: #343a40;
+    color: #fff;
+    text-align: left;
+    padding: 12px;
+}
+
+td {
+    padding: 12px;
+}
+
+/* Kẻ 1 đường phía trên dòng tổng */
+tfoot td {
+    border-top: 1px solid #dee2e6;
+}
