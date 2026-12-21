@@ -1,0 +1,87 @@
+
+        /* Khung chính: rộng 520px, căn giữa trang (margin auto), nền xám, viền đỏ */
+        .container {
+            width: 520px;
+            margin: 30px auto;
+            padding: 20px 30px;
+            background-color: #9e9ea8;
+            border: 1px solid red;
+            font-family: Arial, sans-serif;
+            box-sizing: border-box;
+        }
+
+        /* Tiêu đề màu xanh, căn giữa */
+        .container h1 {
+            color: blue;
+            text-align: center;
+            font-size: 26px;
+            font-weight: normal;
+            margin: 0 0 20px 0;
+        }
+
+        /* Mỗi dòng nhập: dùng flex để nhãn và ô nhập nằm cùng 1 hàng */
+        #input {
+            display: flex;
+            align-items: center;
+            margin-bottom: 12px;
+        }
+
+        #input > span {
+            width: 95px;
+            font-size: 14px;
+        }
+
+        #input input[type="text"] {
+            padding: 4px 6px;
+            border: 1px solid #ccc;
+            background-color: #f2f2f2;
+            font-size: 14px;
+        }
+
+        /* Ô bị khoá (ô Summarise) đổi màu nền */
+        #input input[type="text"]:disabled {
+            color: #222;
+            background-color: #ebeae6;
+        }
+
+        #form-horizontal {
+            width: 100%;
+        }
+
+        /* .row và .col-sm-*: tự viết lại kiểu lưới giống Bootstrap bằng flex */
+        .row {
+            display: flex;
+            align-items: center;
+        }
+
+        .col-sm-2 {
+            width: 95px;
+            font-size: 14px;
+        }
+
+        .col-sm-4 {
+            width: 140px;
+        }
+
+        .col-sm-8 {
+            flex: 1;
+        }
+
+        .col-sm-10 {
+            flex: 1;
+        }
+
+        /* Dòng chữ xếp loại: chữ to, màu đỏ mặc định (JS sẽ đổi màu) */
+        #display {
+            color: red;
+            font-size: 24px;
+            min-height: 30px;
+            margin: 12px 0;
+        }
+
+        input[type="button"] {
+            padding: 5px 14px;
+            margin-right: 10px;
+            font-size: 14px;
+            cursor: pointer;
+        }
