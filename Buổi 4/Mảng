@@ -1,0 +1,18 @@
+var numbers = [3, 7, 2, 8, 10];
+var total = 0;
+var evenTotal = 0;
+var oddTotal = 0;
+
+for (var i = 0; i < numbers.length; i++) {
+    total += numbers[i];
+
+    if (numbers[i] % 2 === 0) {
+        evenTotal += numbers[i];
+    } else {
+        oddTotal += numbers[i];
+    }
+}
+
+console.log("Tong cac phan tu:", total);
+console.log("Tong cac phan tu chan:", evenTotal);
+console.log("Tong cac phan tu le:", oddTotal);

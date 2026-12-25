@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Shop DEBUG</title>
+    <link rel="stylesheet" href="text.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="navigation" aria-label="Điều hướng chính">
+            <a class="brand" href="#top">
+                <span class="brand-mark" aria-hidden="true">S</span>
+                <span>Shop DEBUG</span>
+            </a>
+            <div class="nav-links">
+                <a class="active" href="#top">Trang chủ</a>
+                <a href="#men">Thời Trang Nam</a>
+                <a href="#women">Thời Trang Nữ</a>
+                <a href="#news">Tin Tức</a>
+            </div>
+            <form class="search-form" role="search">
+                <input id="search-input" type="search" placeholder="Tìm Kiếm ..." aria-label="Tìm kiếm sản phẩm">
+                <button type="submit">Tìm Kiếm</button>
+            </form>
+        </nav>
+    </header>
+
+    <main id="top" class="page-content">
+        <section id="men" class="product-section">
+            <h1>THỜI TRANG NAM</h1>
+            <div id="men-products" class="product-grid product-grid-men"></div>
+        </section>
+        <section id="women" class="product-section">
+            <h1>THỜI TRANG NỮ</h1>
+            <div id="women-products" class="product-grid product-grid-women"></div>
+        </section>
+        <p id="no-results" class="no-results" hidden>Không tìm thấy sản phẩm.</p>
+        <section id="news" class="news-section">
+            <h2>Tin Tức</h2>
+        </section>
+    </main>
+
+    <footer class="site-footer">IT TEAM</footer>
+    <script src="text.js"></script>
+</body>
+</html>

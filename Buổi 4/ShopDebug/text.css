@@ -1,0 +1,259 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    color: #252525;
+    background: #fff;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.site-header {
+    border-top: 1px solid #ddd;
+    border-bottom: 1px solid #eee;
+}
+
+.navigation {
+    width: min(1120px, calc(100% - 36px));
+    min-height: 112px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #252525;
+    font-size: 20px;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.brand-mark {
+    width: 48px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    color: #fff;
+    background: #b94a48;
+    border: 3px solid #e8ba56;
+    border-radius: 45% 45% 38% 38%;
+    font-family: Georgia, serif;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+}
+
+.nav-links a {
+    max-width: 105px;
+    color: #777;
+    font-size: 18px;
+    line-height: 1.5;
+    text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+    color: #a52e2e;
+}
+
+.nav-links a.active {
+    font-weight: 700;
+    text-decoration: underline;
+}
+
+.search-form {
+    width: 265px;
+    display: grid;
+    gap: 5px;
+}
+
+.search-form input {
+    width: 100%;
+    min-height: 42px;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font: inherit;
+    font-size: 17px;
+}
+
+.search-form button {
+    justify-self: start;
+    min-height: 40px;
+    padding: 7px 14px;
+    color: #b94a48;
+    background: #fff;
+    border: 1px solid #b94a48;
+    border-radius: 5px;
+    font: inherit;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.search-form button:hover {
+    color: #fff;
+    background: #b94a48;
+}
+
+.page-content {
+    width: min(1200px, calc(100% - 36px));
+    margin: 26px auto 60px;
+}
+
+.product-section {
+    margin-bottom: 52px;
+    scroll-margin-top: 20px;
+}
+
+.product-section h1 {
+    margin: 22px 0 28px;
+    color: #a52e2e;
+    font-size: 32px;
+    font-weight: 500;
+    text-align: center;
+}
+
+.product-grid {
+    display: grid;
+    align-items: start;
+    gap: 24px;
+}
+
+.product-grid-men {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+
+.product-grid-women {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.product-card {
+    overflow: hidden;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.product-image {
+    display: block;
+    width: 100%;
+    height: 400px;
+    object-fit: cover;
+    background: #f3f3f3;
+}
+
+.product-content {
+    min-height: 192px;
+    padding: 18px 20px 20px;
+}
+
+.product-name {
+    min-height: 48px;
+    margin: 0 0 12px;
+    font-size: 19px;
+    font-weight: 500;
+    line-height: 1.35;
+}
+
+.product-price {
+    margin: 0 0 18px;
+    font-size: 18px;
+}
+
+.buy-button {
+    padding: 10px 15px;
+    color: #fff;
+    background: #d93648;
+    border: 1px solid #d93648;
+    border-radius: 5px;
+    font: inherit;
+    font-size: 17px;
+    cursor: pointer;
+}
+
+.buy-button:hover {
+    background: #b92737;
+    border-color: #b92737;
+}
+
+.no-results {
+    padding: 20px;
+    color: #666;
+    text-align: center;
+}
+
+.news-section {
+    padding-top: 10px;
+    border-top: 1px solid #eee;
+}
+
+.news-section h2 {
+    color: #a52e2e;
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.site-footer {
+    padding: 14px 20px;
+    color: #888;
+    font-size: 14px;
+}
+
+@media (max-width: 950px) {
+    .navigation {
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 16px 0;
+    }
+
+    .product-grid-men,
+    .product-grid-women {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 600px) {
+    .navigation {
+        gap: 16px;
+    }
+
+    .nav-links {
+        width: 100%;
+        flex-wrap: wrap;
+        gap: 12px 20px;
+    }
+
+    .nav-links a {
+        font-size: 16px;
+    }
+
+    .search-form {
+        width: min(100%, 320px);
+    }
+
+    .product-grid-men,
+    .product-grid-women {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 360px;
+    }
+}
